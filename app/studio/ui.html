@@ -523,6 +523,7 @@ header select { height:27px; font-size:12px; }
   <button class="icon" id="undo" title="復原（⌘Z）"><svg class="i"><use href="#i-undo"/></svg></button>
   <button class="icon" id="redo" title="重做（⇧⌘Z）"><svg class="i"><use href="#i-redo"/></svg></button>
   <button class="icon" id="help" title="快捷鍵（?）"><svg class="i"><use href="#i-help"/></svg></button>
+  <button class="icon" id="lang" title="切換成英文介面（English）"></button>
   <button class="text" id="lookbtn" title="版型、人物樣式、顏色">設定 ▾</button>
   <div id="lookpanel">
     <label>比例<select id="ratio" title="出片比例"></select></label>
@@ -827,7 +828,7 @@ function addFx(payload, at, clicked) {
   } else {
     change(() => {
       S.fx.push({ name: payload.key, at: +Math.min(at, Math.max(0, D() - 0.2)).toFixed(2),
-                  dur: +Math.max(0.2, Math.min(fxInfo(payload.key).dur, D() - at)).toFixed(2), strength: 1 });
+                  dur: +Math.max(0.2, Math.min(fxInfo(payload.key).dur, D() - at)).toFixed(2), strength: 1, ...starters(payload.key) });
       sel = { fx: S.fx.length - 1 };
     });
     if (fxInfo(payload.key).tab === 'text') { const input = $('fxtext'); if (input) { input.focus(); input.select(); } }
@@ -1009,7 +1010,7 @@ const captionAt = (name, frame) => {         // 這一格的字幕；那一句�
   const part = (capParts[name] || []).find(p => frame >= p[0] && frame < p[1] && p[3] === row[0] && p[4] === row[1] && p[5] === row[2]);
   return part ? part[2] : row[2];
 };
-let asrRole = localStorage.getItem('asrRole') || 'source';      // 本機辨識模型（下拉選單）
+let asrRole = localStorage.getItem('asrRole') || (document.documentElement.lang === 'en' ? 'sub_auto' : 'source');      // 本機辨識模型（下拉選單）
 let dubVoice = localStorage.getItem('dubVoice') || 'af_heart';
 let seenHeard = null;                          // 伺服器聽寫完成的次序：新的才套用
 async function listen(name) {
@@ -2326,6 +2327,11 @@ function drawSafe() {
 }
 $('layoutimg').addEventListener('load', drawSafe);
 addEventListener('resize', drawSafe);
+{                                            // 換介面語言：記在這台電腦的瀏覽器，重新讀取就換好；表在 i18n/en.json
+  const english = document.documentElement.lang === 'en';
+  $('lang').textContent = english ? '\u4e2d' : 'EN';
+  $('lang').onclick = () => { document.cookie = 'lang=' + (english ? 'zh' : 'en') + '; path=/; max-age=31536000; samesite=strict'; location.reload(); };
+}
 $('safe').onclick = () => { safeOn = !safeOn; try { localStorage.setItem('safeOn', safeOn ? '1' : '0'); } catch (e) { /* 存不了就只管這一次 */ } drawSafe(); if (safeData) say(safeOn ? safeData.note : '安全框關了'); };
 const NO_LOOK = { flip: false, vflip: false, rotate: 0, zoom: 1, panx: 0, pany: 0, reverse: false };
 const toolClip = () => L[selClip() ?? clipAt(outTime())];
@@ -2352,6 +2358,9 @@ async function freezeHere(seconds = 2) {
   try { await post('/api/freeze', { unit: c.u, frame, seconds }); } catch (e) { say('定格不了：' + e.message); return; }
   past.push(before); future.length = 0;
   await load(); say('已定格 ' + seconds + ' 秒（⌘Z 可復原）');
+}
+function starters(key) {                     // 換成別的語言時，剛放上去的字用那個語言寫；中文介面沒有這一欄，存檔照舊
+  return Object.fromEntries((fxInfo(key).fields || []).filter(f => f.starter).map(f => [f.key, f.starter]));
 }
 function addHere(key, at, dur) {             // 在指定時間直接加一個效果（淡入淡出用）
   outTimeKept = outTime();
@@ -3125,7 +3134,7 @@ function teardownBar() {                      // 拆解模板工具箱：選一�
 function filterLibrary() {
   const group = chosenGroup[tab] || '', words = findText.trim().toLowerCase();
   const nodes = [...$('library').querySelectorAll('[data-group]')];
-  const inside = n => !group || n.dataset.group === group || (n.dataset.tags || '').split(' ').includes(group);
+  const inside = n => !group || n.dataset.group === group || (n.dataset.tags || '').split('|').includes(group);
   for (const n of nodes) if (n.classList.contains('item')) n.hidden = !inside(n) || (words && !n.dataset.search.includes(words));
   const shown = nodes.filter(n => n.classList.contains('item') && !n.hidden).length, tag = $('findcount');
   if (tag) tag.textContent = '共 ' + shown + ' 個';
@@ -3378,7 +3387,7 @@ async function wipeAll() {                 // 素材區＋時間軸一次清光�
   say('全部清光了（素材區 ' + names.length + ' 個、時間軸全空；原始檔案都還在' + (inUse.size ? '；固定或標了「保留」的 ' + inUse.size + ' 個素材沒動' : '') + '）；⌘Z 可復原');
 }
 function clearTrack(list, label) {          // 單一軌一鍵清空，不用先選；標了「保留」的留著
-  const key = { 素材: 'overlays', 特效: 'fx', 音軌: 'audio' }[label], items = S[key], drop = items.filter(x => !x.keep).length;
+  const key = { '素材': 'overlays', '特效': 'fx', '音軌': 'audio' }[label], items = S[key], drop = items.filter(x => !x.keep).length;
   if (!drop) { say(label + '軌沒有可清的' + (items.length ? '（都標了「保留」）' : '')); return; }
   outTimeKept = outTime();
   change(() => { S[key] = items.filter(x => x.keep); sel = null; });
@@ -3558,7 +3567,7 @@ function drawLibrary() {
       n.title = t.name + '：' + (t.when || t.use) + '\n標籤：' + (t.tags || []).join('、') + (seen.length ? '\n用到：' + seen.map(x => fxInfo(x.name).name).join('＋') + (seen.length < t.items.length ? '＋音效' : '') : '')
         + ((t.slots || []).length ? '\n素材欄位：' + t.slots.map(x => x.label + '（' + x.from + ' 秒起、' + x.dur + ' 秒）').join('、') + '——套用時填進這支片自己的素材' : '')
         + (d.cuts ? '\n切 ' + d.cuts + ' 刀、間隔約 ' + d.gap + ' 秒；轉場 ' + Object.entries(d.transitions || {}).map(([k, v]) => fxInfo(k).name + '×' + v).join('、') : '');
-      n.dataset.tags = (t.tags || []).join(' ');
+      n.dataset.tags = (t.tags || []).join('|');
       n.onclick = () => { applyTemplate(t); post('/api/route', { features: routeFeatures(), want: routeWant || '', chosen: t.key }).catch(() => {}); };
       if (t.mine) {
         const del = sureButton('trash', '', '再按一次刪掉這個模板（片子上已套的不受影響）', async () => {
@@ -3576,7 +3585,7 @@ function drawLibrary() {
     if (tab === 'motion') for (const m of P.motions) item(m.name, icon('spark'), { type: 'motion', key: m.key }, '字卡動法');
     for (const e of rows) {
       const card = item(e.name, el('span'), { type: tab === 'trans' ? 'trans' : 'fx', key: e.key }, e.group, e.use);
-      card.dataset.tags = (e.tags || []).join(' '); thumbOf(card, e.key);
+      card.dataset.tags = (e.tags || []).join('|'); thumbOf(card, e.key);
       card.dataset.search += ' ' + e.key.replace(/_/g, ' ') + ' ' + (e.tags || []).join(' ').toLowerCase();
     }
     if (tab === 'filter') box.insertBefore(filterBar(), grid);

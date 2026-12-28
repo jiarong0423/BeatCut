@@ -8,7 +8,7 @@
 
 The person in the demo is AI-generated; the green backdrop on the left was composited in.
 
-> The interface is in Traditional Chinese for now. The [tutorial](docs/TUTORIAL.en.md) lists every button you need with its English meaning. Help with translating the interface is welcome.
+> The interface is in English and Traditional Chinese. It follows your browser's language; the **EN / 中** button at the top right switches it. The project started in Taiwan, so some ready-made word stickers are drawn in Chinese.
 
 ## What makes it different
 **1. A library that is ready when you open it**
@@ -21,7 +21,7 @@ The person in the demo is AI-generated; the green backdrop on the left was compo
 - 39 of them, 22 with six colour schemes each: speed lines, impact words, power aura, shojo, comic cover and more.
 - People and faces are found automatically; text and effects keep clear of them.
 
-![Library](docs/tutorial/2-library.jpg)
+![Library](docs/tutorial/2-library.en.jpg)
 
 ## Start
 Get the whole project first: **Code → Download ZIP** on this page (about 190 MB, assets included), then unzip it.
@@ -56,7 +56,7 @@ Projects live in `BeatCut` inside your Movies/Videos folder; set `BEATCUT_HOME` 
 Editing, cut-outs, captions and export all run locally. No account, no tracking. The network is used only to install, or to fetch a font or the speech model, and only when you ask for it.
 
 ## Known limits
-- The interface is in Chinese for now.
+- The ready-made word stickers and variety-show captions have Chinese drawn into the picture. For English words, use the styled text effects, where you type your own. The installer, the MCP tool descriptions and the code comments are still in Chinese.
 - People have used it on one Apple-silicon Mac only. Windows, Linux and Intel Macs have been installed and exported on automatically by GitHub test machines, but nobody has reported back yet. Please [report problems](../../issues).
 - Export needs memory: 16 GB recommended. When there is too little it does not start, and says why. On Windows it cannot pause midway; it warns, then stops.
 - On ordinary backgrounds the bundled small model can miss edges in dark scenes, matching colours or overlapping people. A flat, evenly lit green `#00B140` or blue `#0047BB` backdrop gives the cleanest result.

@@ -27,6 +27,7 @@ flowchart LR
 | Where | What |
 |---|---|
 | `app/studio/` | The app: server, page, editing logic, preview, export, tests |
+| `app/studio/i18n.py`, `i18n/` | Interface language: one table from the Chinese source text to English, applied only on the way to the screen. Saved projects and logic never depend on it |
 | `app/studio/plugins/` | Effects, transitions, filters, lettering, stickers, templates. Drop a file in and it loads |
 | `app/canvas/` | Animated text cards: drawing, motion, sound |
 | `app/cover/` | Finds text or pictures that cover a face or person and moves them |

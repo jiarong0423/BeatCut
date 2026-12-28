@@ -4,6 +4,7 @@
 音軌上的時間點＝撞上的那一刻；混音時往前挪 sync.at 秒開始播。
 """
 import json
+import re
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
@@ -88,7 +89,7 @@ def listing():
         if repeats[name] > 1:
             seen[name] += 1
             name = f'{name} {seen[name]}'
-        rows.append({'id': s['id'], 'name': name, 'cat': s['category'], 'dur': s['duration'], 'db': default_volume(s['id']),
+        rows.append({'id': s['id'], 'name': name, 'en': re.sub(r'(\.wav| \d{3}| \(\d+\))', '', s['name']), 'cat': s['category'], 'dur': s['duration'], 'db': default_volume(s['id']),
                      'lead': s['sync']['at'], 'more': ' '.join([s['name'], *s.get('use_for', []), *s.get('tags', [])])})
     present = {r['cat'] for r in rows}
     return {'sounds': rows, 'categories': [[k, v] for k, v in CATEGORIES.items() if k in present],

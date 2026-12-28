@@ -1,4 +1,9 @@
 # 更新紀錄 Changelog
+## 0.2.0（2026-12-28）
+- 介面有英文了：跟著瀏覽器的語言走，右上角可以切換；素材、特效、錯誤訊息都有英文，也能用英文搜尋。English interface: follows the browser language, with a switch at the top right.
+- 英文介面放上去的字是英文起始字，聽寫預設改成自動偵測語言。Text effects start with English words and captions default to automatic language detection.
+- 檔名、字幕、專案內容不翻譯，兩種語言開同一個專案都一樣。Projects are the same in both languages.
+
 ## 0.1.0（2026-12-28）
 第一次公開。First public release.
 

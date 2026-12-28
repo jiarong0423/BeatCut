@@ -57,13 +57,13 @@ def inside(folder, name):
 
 def items(_project=None):
     """配樂另外放在「配樂曲庫」那一頁（songs）。"""
-    return [{'id': key, 'name': card['zh'], 'kind': TYPES[card['kind']], 'seconds': card.get('seconds') or None, 'group': '綜藝' if card.get('style') == 'variety' else GROUPS[card['kind']],
+    return [{'id': key, 'name': card['zh'], 'en': card.get('en', ''), 'kind': TYPES[card['kind']], 'seconds': card.get('seconds') or None, 'group': '綜藝' if card.get('style') == 'variety' else GROUPS[card['kind']],
              'use': card.get('use', ''), 'licence': card['licence'], 'words': ' '.join(str(card.get(k, '')) for k in ('zh', 'en', 'use', 'style')).lower() + ' ' + ALIAS.get(card['zh'], ''),
              'chroma': 'green' if card['kind'] == 'overlay' else '', 'place': PLACE.get(card['kind']) or ('auto' if TYPES[card['kind']] == 'image' else None), 'motion': card.get('motion')} for key, (card, _) in cards().items() if card['kind'] != 'music']
 
 
 def songs():
-    return [{'id': SONG + key, 'name': card['zh'], 'kind': 'audio', 'seconds': card['seconds'], 'group': GROUPS['music'], 'bpm': card['bpm'], 'use': f"{card['use']}・每分鐘 {card['bpm']} 拍", 'licence': card['licence'],
+    return [{'id': SONG + key, 'name': card['zh'], 'en': card.get('en', ''), 'kind': 'audio', 'seconds': card['seconds'], 'group': GROUPS['music'], 'bpm': card['bpm'], 'use': f"{card['use']}・每分鐘 {card['bpm']} 拍", 'licence': card['licence'],
              'words': ' '.join(str(card.get(k, '')) for k in ('zh', 'en', 'use', 'find')).lower() + ' 配樂 音樂'} for key, (card, _) in cards().items() if card['kind'] == 'music']
 
 

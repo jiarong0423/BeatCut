@@ -30,6 +30,7 @@ import clipfx  # noqa: E402
 import core
 import dub  # noqa: E402
 import fx  # noqa: E402
+import i18n  # noqa: E402
 import routing  # noqa: E402
 import segments  # noqa: E402
 import teardown  # noqa: E402
@@ -399,8 +400,12 @@ class Handler(BaseHTTPRequestHandler):
         port = self.server.server_address[1]
         return self.headers.get('Host') in (f'127.0.0.1:{port}', f'localhost:{port}')
 
+    def lang(self):
+        return i18n.choose(self.headers.get('Cookie'), self.headers.get('Accept-Language'))
+
     def send(self, code, body, kind='application/json; charset=utf-8', extra=()):
         if not isinstance(body, bytes):
+            body = i18n.reply(self.lang(), urlparse(self.path).path, body)          # 只換給人看的欄位；中文介面原樣送
             body = json.dumps(body, ensure_ascii=False).encode('utf-8')
         self.send_response(code)
         self.send_header('Content-Type', kind)
@@ -600,7 +605,7 @@ class Handler(BaseHTTPRequestHandler):
         path, query = unquote(url.path), parse_qs(url.query)
         try:
             if path == '/':
-                return self.send(200, (HERE / 'ui.html').read_bytes(), 'text/html; charset=utf-8')
+                return self.send(200, i18n.page(self.lang(), (HERE / 'ui.html').read_text(encoding='utf-8')).encode('utf-8'), 'text/html; charset=utf-8')
             if path == '/api/checkup':
                 return self.send(200, checkup.report())
             if path == '/api/library':
@@ -638,6 +643,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(200, self.project.highlight_picks(float(query.get('want', ['30'])[0]), int(query.get('count', ['3'])[0])))
             if path == '/api/textfile':                             # 字幕檔、逐字稿、章節：照現在的剪接算，不用出片
                 name, body = self.project.text_file(query.get('kind', ['srt'])[0])
+                if query.get('kind') == ['notes']:                  # 剪輯說明是工作台寫的句子，跟著介面換；字幕和逐字稿是內容，不換
+                    body = '\n'.join(i18n.text(self.lang(), line) for line in body.split('\n'))
                 return self.send(200, body.encode('utf-8'), 'text/plain; charset=utf-8', [('Content-Disposition', f'attachment; filename="{name}"')])
             if path == '/api/safezone':                             # 安全框（只算不改）
                 return self.send(200, self.project.safe_zone())
@@ -666,7 +673,7 @@ class Handler(BaseHTTPRequestHandler):
                 ask = {k: int(query.get(k, ['0'])[0]) for k in ('at', 'from', 'count', 'play', 'wait')}
                 head, shots = self.render.live.frames(max(ask['at'], 0), max(ask['from'], 0), min(max(ask['count'], 1), 60),
                                                       bool(ask['play']), min(ask['wait'], 2000) / 1000)
-                return self.send(200, json.dumps(head, ensure_ascii=False).encode('utf-8') + b'\n' + b''.join(shots), 'application/octet-stream')
+                return self.send(200, json.dumps(i18n.reply(self.lang(), path, head), ensure_ascii=False).encode('utf-8') + b'\n' + b''.join(shots), 'application/octet-stream')
             if path == '/api/layout':                              # 版面試看：成片這一格照版型排出來
                 return self.send(200, self.layout_still(int(query.get('frame', ['0'])[0])), 'image/jpeg')
             if path == '/api/still' and 'unit' in query:            # 章節卡、自己的影片：暫停時看調節
