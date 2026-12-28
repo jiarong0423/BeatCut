@@ -1,0 +1,16 @@
+# 名稱 電腦 大小MB sha256 網址（點兩下安裝時下載；對不上 sha256 就不用。python 那一行只是算大小，由 uv 下載並核對）
+uv mac-arm64 15 9f29a3f22aff771cb5695eb5e3f77e359177e6d09ea0278b0aa3928ec6b63fb1 https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-apple-darwin.tar.gz
+ffmpeg mac-arm64 42 b2da44a8169c4d09a97db996250690c3346f72e4795521d23d3dbb1e72421207 https://media.githubusercontent.com/media/zackees/ffmpeg_bins/df95abcb0ce6efff710dda5ef28a2f6f1dc21493/v8.0/darwin_arm64.zip
+python mac-arm64 85 - -
+uv mac-x86_64 18 07fdb9ee2c47f75a690aa112499a47795d16f4d4c6003e1fb039d129a7f75f45 https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-apple-darwin.tar.gz
+ffmpeg mac-x86_64 53 70fd5b21cb37b6ea97c8b584cf76b3cc6a90179831c9c269811b9716c28605fb https://media.githubusercontent.com/media/zackees/ffmpeg_bins/df95abcb0ce6efff710dda5ef28a2f6f1dc21493/v8.0/darwin.zip
+python mac-x86_64 85 - -
+uv linux-x86_64 17 5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9 https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz
+ffmpeg linux-x86_64 142 ca75b05e887c7a97676632f673031875847be83daa9794298fed9cef8cac14ad https://media.githubusercontent.com/media/zackees/ffmpeg_bins/df95abcb0ce6efff710dda5ef28a2f6f1dc21493/v8.0/linux.zip
+python linux-x86_64 120 - -
+uv linux-arm64 16 8c02faed8eca1fba99194a9ee56c4795ff78d894bb28559cc2898257d7a88fef https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz
+ffmpeg linux-arm64 132 e03efe471c03b999f10988d5db62ae3bd94837463291b3c7755528b100e97d6f https://media.githubusercontent.com/media/zackees/ffmpeg_bins/df95abcb0ce6efff710dda5ef28a2f6f1dc21493/v8.0/linux_arm64.zip
+python linux-arm64 100 - -
+uv windows-x86_64 16 4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip
+ffmpeg windows-x86_64 72 92662c2241e93fe71b3f3a01e94a0b0dc8cfad726019f96b83bc109ce44c5d0b https://media.githubusercontent.com/media/zackees/ffmpeg_bins/df95abcb0ce6efff710dda5ef28a2f6f1dc21493/v8.0/win32.zip
+python windows-x86_64 95 - -

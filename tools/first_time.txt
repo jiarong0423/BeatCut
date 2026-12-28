@@ -1,0 +1,7 @@
+第一次使用，要下載這些（約 {SIZE} MB，裝好佔約 600 MB），全部裝在：
+  {DIR}
+  - uv：安裝工具（github.com/astral-sh）
+  - Python 3.12（github.com/astral-sh）
+  - numpy、opencv、pillow、fonttools：算畫面、認人臉（pypi.org）
+  - ffmpeg：讀寫影片（github.com/zackees/ffmpeg_bins）
+不會動到電腦裡其他的 Python。你的影片不會上傳。要移除：把這個資料夾丟掉就好。

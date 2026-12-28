@@ -1,0 +1,192 @@
+{
+ "detect": [
+  [
+   "榜單",
+   "今天五個"
+  ],
+  [
+   "身分",
+   "第[一二三四五]名"
+  ],
+  [
+   "警告",
+   "限制|尚未|警告|自己判斷|風險"
+  ],
+  [
+   "流程",
+   "任務|上手|步驟|先.+再"
+  ],
+  [
+   "大數字",
+   "顆星|百分之|[0-9]{3,}"
+  ],
+  [
+   "並列要點",
+   "、.+、"
+  ],
+  [
+   "對照",
+   "或|還是|不可逆"
+  ],
+  [
+   "重點",
+   "."
+  ]
+ ],
+ "routes": {
+  "榜單": {
+   "template": "list",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "高",
+   "fx": []
+  },
+  "身分": {
+   "template": "name",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "高",
+   "fx": []
+  },
+  "大數字": {
+   "motion": "roll",
+   "template": "number",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "高",
+   "fx": [
+    "glow"
+   ]
+  },
+  "並列要點": {
+   "template": "tiles",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "中",
+   "fx": []
+  },
+  "對照": {
+   "template": "compare",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "中",
+   "fx": []
+  },
+  "流程": {
+   "template": "flow",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "中",
+   "fx": []
+  },
+  "警告": {
+   "template": "word",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "緊",
+   "fx": []
+  },
+  "重點": {
+   "template": "word",
+   "camera": "still",
+   "transition": "fade",
+   "sound_in": null,
+   "sound_item": null,
+   "mood": "中",
+   "fx": [
+    "glow"
+   ]
+  }
+ },
+ "reveal_sound": "slot",
+ "icon_sound": {
+  "star": "slot"
+ },
+ "moods": {
+  "高": {
+   "pulse": 0.0,
+   "every": 2,
+   "music_db": 0
+  },
+  "中": {
+   "pulse": 0.0,
+   "every": 7,
+   "music_db": 0
+  },
+  "緊": {
+   "pulse": 0.0,
+   "every": 7,
+   "music_db": 0
+  }
+ },
+ "music": {
+  "note": "預設節拍：92 BPM、每 0.652 秒一拍。pulse＝畫面與音效用的格＝半拍；bar＝章節卡幾格。",
+  "beat": 0.652,
+  "pulse": 0.326,
+  "bar": 8
+ },
+ "fx": {
+  "particles": {
+   "beats": 5,
+   "params": {
+    "count": 90,
+    "size": 4.0,
+    "color": [
+     255,
+     210,
+     110
+    ]
+   }
+  },
+  "light_streak": {
+   "beats": 3,
+   "params": {
+    "peak": 0.6,
+    "tint": [
+     255,
+     214,
+     130
+    ]
+   }
+  },
+  "shake": {
+   "beats": 2,
+   "params": {
+    "amp": 12.0,
+    "freq": 4.0,
+    "decay": 3.0
+   }
+  },
+  "rgb_split": {
+   "beats": 1,
+   "params": {
+    "amount": 10.0
+   }
+  },
+  "glow": {
+   "beats": 4,
+   "params": {
+    "strength": 0.8
+   }
+  }
+ },
+ "reveal_fx": [
+  "glow",
+  "light_streak",
+  "particles"
+ ]
+}

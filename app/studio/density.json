@@ -1,0 +1,11 @@
+{
+ "_說明": "疊太滿提醒的上限（只提醒，不擋出片）。數值是起始值，可在這裡改。",
+ "step": 0.1,
+ "at_once": 2,
+ "overlays_at_once": 1,
+ "hold": 0.5,
+ "plain_share": 0.2,
+ "still": 10.0,
+ "short": 10.0,
+ "look_share": 0.5
+}

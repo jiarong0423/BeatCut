@@ -1,0 +1,1236 @@
+{
+ "s01": {
+  "tag": "大數字",
+  "title": "示範文字示範",
+  "label": "示範文字",
+  "big": "+6,790",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範文字：範文字示",
+    "cue": "示範"
+   }
+  ],
+  "icon": "star",
+  "cue": "6,790"
+ },
+ "s02": {
+  "tag": "重點",
+  "title": "示範文字示範文",
+  "big": "markdown",
+  "tone": "gold",
+  "lines": [
+   {
+    "text": "示範文字示範",
+    "cue": "示範文"
+   },
+   "示範文字 preview.html 文字示"
+  ],
+  "icon": "file"
+ },
+ "s03": {
+  "tag": "榜單",
+  "title": "12/11 文字　範文字示",
+  "rows": [
+   {
+    "rank": 5,
+    "name": "Alpha",
+    "cue": "Uniform"
+   },
+   {
+    "rank": 4,
+    "name": "Echo",
+    "cue": "Echo"
+   },
+   {
+    "rank": 3,
+    "name": "Yankee",
+    "cue": "Yankee"
+   },
+   {
+    "rank": 2,
+    "name": "Lima",
+    "cue": "Lima"
+   },
+   {
+    "rank": 1,
+    "name": "Xray",
+    "cue": "Xray"
+   }
+  ]
+ },
+ "s04": {
+  "tag": "對照",
+  "title": "示範文字示",
+  "left": {
+   "head": "頁面順序",
+   "tone": "green",
+   "lines": [
+    "Romeo 範文",
+    "示範文字示"
+   ],
+   "cue": "Romeo",
+   "icon": "check"
+  },
+  "right": {
+   "head": "週增星數",
+   "tone": "red",
+   "lines": [
+    "示範文字示"
+   ],
+   "cue": "示範",
+   "icon": "warn"
+  }
+ },
+ "s05": {
+  "tag": "並列要點",
+  "title": "示範文字示範文字",
+  "tiles": [
+   {
+    "head": "做什麼",
+    "cue": "示範文",
+    "icon": "bubble"
+   },
+   {
+    "head": "亮點",
+    "cue": "示範",
+    "icon": "star"
+   },
+   {
+    "head": "上手",
+    "cue": "示範",
+    "icon": "terminal"
+   },
+   {
+    "head": "限制",
+    "cue": "示範",
+    "tone": "red",
+    "icon": "warn"
+   }
+  ],
+  "chips": [
+   {
+    "text": "12/11 文",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s06": {
+  "tag": "身分",
+  "owner": "VoltAgent /",
+  "name": "Alpha",
+  "chips": [
+   "markdown",
+   "MIT 示範"
+  ],
+  "icon": "file",
+  "cue": "Uniform"
+ },
+ "s07": {
+  "tag": "大數字",
+  "title": "Alpha 文字示",
+  "label": "示範文字",
+  "big": "+6,790",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範文字 138,000 範",
+    "cue": "示範"
+   }
+  ],
+  "icon": "star",
+  "cue": "6,790"
+ },
+ "s08": {
+  "tag": "流程",
+  "title": "示範文字 Oscar",
+  "steps": [
+   {
+    "head": "網站風格",
+    "sub": "示範文字",
+    "cue": "示範",
+    "icon": "globe"
+   },
+   {
+    "head": "Oscar",
+    "sub": "示範文字",
+    "cue": "示範",
+    "icon": "file"
+   },
+   {
+    "head": "給 AI 讀",
+    "cue": "AI 字",
+    "icon": "bubble"
+   }
+  ]
+ },
+ "s09": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "files",
+  "title": "示範文　示範文字示範",
+  "window": "專案資料夾",
+  "lines": [
+   {
+    "text": "my-project/",
+    "icon": "folder"
+   },
+   {
+    "text": "Oscar",
+    "depth": 1,
+    "tone": "gold",
+    "cue": "示範"
+   },
+   {
+    "text": "index.html",
+    "depth": 1
+   },
+   {
+    "text": "示範文字示範文字",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s10": {
+  "tag": "對照",
+  "title": "示範文　示範文字示",
+  "left": {
+   "head": "Maple",
+   "tone": "red",
+   "lines": [
+    "示範文"
+   ],
+   "cue": "Maple",
+   "icon": "cube"
+  },
+  "right": {
+   "head": "markdown",
+   "tone": "green",
+   "lines": [
+    "示範文字示範文字"
+   ],
+   "cue": "markdown",
+   "icon": "file"
+  }
+ },
+ "s11": {
+  "tag": "流程",
+  "title": "示範文字",
+  "steps": [
+   {
+    "head": "挑一份",
+    "cue": "示範",
+    "icon": "clipboard"
+   },
+   {
+    "head": "放進專案",
+    "cue": "示範",
+    "icon": "folder"
+   },
+   {
+    "head": "請 AI 生成",
+    "sub": "示範文",
+    "cue": "示 AI",
+    "icon": "bubble"
+   }
+  ]
+ },
+ "s12": {
+  "tag": "大數字",
+  "title": "示範文字",
+  "label": "README 字示範文（示）",
+  "big": "134",
+  "count": false,
+  "lines": [
+   {
+    "text": "示 AI 範文字示範文字",
+    "cue": "AI 字示"
+   }
+  ],
+  "icon": "file",
+  "cue": "134"
+ },
+ "s13": {
+  "tag": "警告",
+  "title": "示範",
+  "tiles": [
+   {
+    "head": "文字描述",
+    "sub": "示範文字",
+    "cue": "示範文字",
+    "tone": "red",
+    "icon": "file"
+   },
+   {
+    "head": "非官方規範",
+    "sub": "示範文字",
+    "cue": "示範",
+    "tone": "red",
+    "icon": "warn"
+   },
+   {
+    "head": "不保證一樣",
+    "sub": "示範文字",
+    "cue": "示範文",
+    "tone": "red",
+    "icon": "magnifier"
+   }
+  ],
+  "template": "tiles"
+ },
+ "s14": {
+  "tag": "警告",
+  "template": "tiles",
+  "title": "示範文字示範",
+  "tiles": [
+   {
+    "head": "內容來源",
+    "sub": "示範文字示範文",
+    "tone": "red",
+    "cue": "示範",
+    "icon": "globe"
+   },
+   {
+    "head": "商標與版權",
+    "sub": "示範文字示範文字",
+    "tone": "red",
+    "cue": "示範",
+    "icon": "lock"
+   }
+  ]
+ },
+ "s15": {
+  "tag": "身分",
+  "owner": "andrewyng /",
+  "name": "Echo",
+  "chips": [
+   "Python",
+   "MIT 示範"
+  ],
+  "icon": "clipboard",
+  "cue": "Echo"
+ },
+ "s16": {
+  "tag": "大數字",
+  "title": "Echo 字示範",
+  "label": "示範文字",
+  "big": "+2,909",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範 22,913 文字",
+    "cue": "示範"
+   }
+  ],
+  "icon": "star",
+  "cue": "示範文字"
+ },
+ "s17": {
+  "tag": "並列要點",
+  "title": "示範文字示範 AI 文字",
+  "tiles": [
+   {
+    "head": "做研究",
+    "cue": "示範文",
+    "icon": "magnifier"
+   },
+   {
+    "head": "整理文件",
+    "cue": "示範文字",
+    "icon": "file"
+   },
+   {
+    "head": "審程式碼",
+    "cue": "示範文字",
+    "icon": "terminal"
+   }
+  ],
+  "chips": [
+   {
+    "text": "Jade",
+    "cue": "Jade"
+   },
+   {
+    "text": "Birch",
+    "cue": "Birch"
+   },
+   {
+    "text": "示範",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s18": {
+  "tag": "對照",
+  "template": "screen",
+  "kind": "dialog",
+  "title": "示範文　示範文字示範",
+  "window": "要你核准",
+  "lines": [
+   {
+    "text": "示範文字示範文字？",
+    "buttons": [
+     "示範",
+     "示範"
+    ],
+    "icon": "check",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字示範：字示範文",
+    "tone": "red",
+    "icon": "warn",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s19": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "table",
+  "title": "示範文　示範文字示範文",
+  "window": "操作紀錄",
+  "columns": [
+   "示範文字",
+   "示範",
+   "示範文"
+  ],
+  "lines": [
+   {
+    "cells": [
+     "示範文字示",
+     "示範文",
+     "示"
+    ],
+    "cue": "示範"
+   },
+   {
+    "cells": [
+     "示範 brief.md",
+     "示範文",
+     "示"
+    ],
+    "cue": "示範"
+   },
+   {
+    "cells": [
+     "示範文字",
+     "示範文",
+     "示"
+    ],
+    "cue": "示範文"
+   }
+  ]
+ },
+ "s20": {
+  "tag": "對照",
+  "title": "示範文　示範文字示",
+  "left": {
+   "head": "雲端",
+   "tone": "blue",
+   "lines": [
+    "示範文字示"
+   ],
+   "cue": "示範",
+   "icon": "cloud"
+  },
+  "right": {
+   "head": "本機",
+   "tone": "green",
+   "lines": [
+    "Ollama"
+   ],
+   "cue": "示範",
+   "icon": "laptop"
+  }
+ },
+ "s21": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "doc",
+  "title": "示範　字示範文字",
+  "window": "brief.md",
+  "lines": [
+   {
+    "text": "示範文字",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字示範",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s22": {
+  "tag": "警告",
+  "title": "示範",
+  "big": "示範文字",
+  "tone": "red",
+  "lines": [
+   {
+    "text": "示範文 open beta",
+    "cue": "示範文字"
+   }
+  ],
+  "icon": "warn",
+  "cue": "示範文字"
+ },
+ "s23": {
+  "tag": "警告",
+  "template": "compare",
+  "title": "示範文字示範",
+  "left": {
+   "head": "Windows",
+   "tone": "red",
+   "lines": [
+    "示範文字",
+    {
+     "text": "示 Delta 文字",
+     "cue": "Delta"
+    }
+   ],
+   "cue": "Windows",
+   "icon": "warn"
+  },
+  "right": {
+   "head": "macOS",
+   "tone": "red",
+   "lines": [
+    {
+     "text": "示 Cedar 示範",
+     "cue": "Cedar"
+    }
+   ],
+   "cue": "macOS",
+   "icon": "lock"
+  }
+ },
+ "s24": {
+  "tag": "身分",
+  "owner": "jesdga95 /",
+  "name": "Yankee",
+  "chips": [
+   "C++",
+   "MIT 示範"
+  ],
+  "icon": "gpu",
+  "cue": "Yankee"
+ },
+ "s25": {
+  "tag": "大數字",
+  "title": "Yankee 字示範",
+  "label": "示範文字",
+  "big": "+2,859",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範 5,664 範文",
+    "cue": "示範"
+   }
+  ],
+  "icon": "star",
+  "cue": "示範文字"
+ },
+ "s26": {
+  "tag": "並列要點",
+  "title": "示範文字示範",
+  "tiles": [
+   {
+    "head": "本機推論",
+    "sub": "示範",
+    "cue": "示範",
+    "icon": "laptop"
+   },
+   {
+    "head": "Nova",
+    "sub": "示範 Coral 文字示範",
+    "cue": "Nova",
+    "icon": "gpu"
+   },
+   {
+    "head": "大型模型",
+    "sub": "示範文字示範文",
+    "cue": "示範",
+    "icon": "cube"
+   }
+  ]
+ },
+ "s27": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "bars",
+  "title": "示範文　示範文字示範文字",
+  "window": "記憶體分配",
+  "lines": [
+   {
+    "text": "示範文字示：文字示",
+    "fill": 1.0,
+    "tone": "red",
+    "icon": "gpu",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字示：文字示範文字示",
+    "fill": 0.55,
+    "tone": "green",
+    "icon": "ram",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s28": {
+  "tag": "並列要點",
+  "title": "示範文　示範文 API 示範",
+  "tiles": [
+   {
+    "head": "Victor",
+    "cue": "Victor",
+    "icon": "cloud"
+   },
+   {
+    "head": "Kilo",
+    "cue": "Kilo",
+    "icon": "cloud"
+   }
+  ],
+  "chips": [
+   {
+    "text": "API",
+    "cue": "API"
+   }
+  ]
+ },
+ "s29": {
+  "tag": "並列要點",
+  "title": "示範文　示範 10 文字示",
+  "tiles": [
+   {
+    "head": "Willow",
+    "cue": "Willow",
+    "icon": "cube"
+   },
+   {
+    "head": "Papa",
+    "cue": "Papa",
+    "icon": "cube"
+   },
+   {
+    "head": "Topaz",
+    "cue": "Topaz",
+    "icon": "cube"
+   }
+  ]
+ },
+ "s30": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "terminal",
+  "title": "示範",
+  "window": "終端機",
+  "lines": [
+   {
+    "text": "示範文字示，文字示範文",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字示",
+    "cue": "示範文"
+   },
+   {
+    "text": "Zulu serve",
+    "command": true,
+    "cue": "Zulu"
+   },
+   {
+    "text": "curl …（字示範文）",
+    "command": true,
+    "cue": "curl"
+   },
+   {
+    "text": "ready",
+    "tone": "green",
+    "cue": "ready"
+   }
+  ]
+ },
+ "s31": {
+  "tag": "警告",
+  "title": "示範",
+  "left": {
+   "head": "需要",
+   "tone": "gold",
+   "lines": [
+    {
+     "text": "Nova 文字",
+     "cue": "Nova"
+    },
+    {
+     "text": "Hazel 13",
+     "cue": "Hazel"
+    }
+   ],
+   "cue": "示範",
+   "icon": "gpu"
+  },
+  "right": {
+   "head": "跑不了",
+   "tone": "red",
+   "lines": [
+    {
+     "text": "示範 Linux 範",
+     "cue": "示範"
+    },
+    {
+     "text": "Olive 22.04",
+     "cue": "Olive"
+    }
+   ],
+   "cue": "示範",
+   "icon": "warn"
+  },
+  "template": "compare"
+ },
+ "s32": {
+  "tag": "並列要點",
+  "title": "示範",
+  "tiles": [
+   {
+    "head": "十月建立",
+    "sub": "2026-10-06",
+    "cue": "示範",
+    "icon": "bell"
+   },
+   {
+    "head": "Amber 分支",
+    "sub": "Amber 字示範文",
+    "cue": "Amber",
+    "icon": "folder"
+   }
+  ]
+ },
+ "s33": {
+  "tag": "身分",
+  "owner": "Mikedev /",
+  "name": "Lima",
+  "chips": [
+   "Rust",
+   "Apache-2.0"
+  ],
+  "icon": "ssd",
+  "cue": "Lima"
+ },
+ "s34": {
+  "tag": "大數字",
+  "title": "Lima 文字示",
+  "label": "示範文字",
+  "big": "+6,347",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範文字 16,400 示",
+    "cue": "示範"
+   }
+  ],
+  "icon": "star",
+  "cue": "6,347"
+ },
+ "s35": {
+  "tag": "並列要點",
+  "title": "示範文字示範文字示範",
+  "tiles": [
+   {
+    "head": "Cedar 晶片",
+    "cue": "Cedar",
+    "icon": "laptop"
+   },
+   {
+    "head": "Coral",
+    "cue": "Coral",
+    "icon": "gpu"
+   },
+   {
+    "head": "Rowan",
+    "cue": "Rowan",
+    "icon": "gpu"
+   },
+   {
+    "head": "Violet",
+    "cue": "Violet",
+    "icon": "cube"
+   },
+   {
+    "head": "只用 CPU",
+    "cue": "CPU",
+    "icon": "ram"
+   }
+  ]
+ },
+ "s36": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "bars",
+  "title": "示範文　示範文字，範文字示",
+  "window": "模型分層",
+  "lines": [
+   {
+    "text": "示範：字示範文字",
+    "fill": 0.35,
+    "tone": "gold",
+    "icon": "gpu",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文：示範文字示",
+    "fill": 0.6,
+    "tone": "green",
+    "icon": "ram",
+    "cue": "示範文"
+   },
+   {
+    "text": "Linden 範文：示範文字",
+    "fill": 0.95,
+    "tone": "blue",
+    "icon": "ssd",
+    "cue": "Linden"
+   }
+  ]
+ },
+ "s37": {
+  "tag": "流程",
+  "title": "示範文　示範文字",
+  "steps": [
+   {
+    "head": "下載模型",
+    "cue": "示範",
+    "icon": "download"
+   },
+   {
+    "head": "看你的晶片",
+    "cue": "示範",
+    "icon": "laptop"
+   },
+   {
+    "head": "自動調校",
+    "cue": "示範",
+    "icon": "check"
+   }
+  ]
+ },
+ "s38": {
+  "tag": "並列要點",
+  "title": "示範文　示範文字示範",
+  "tiles": [
+   {
+    "head": "Pearl",
+    "cue": "Pearl",
+    "icon": "terminal"
+   },
+   {
+    "head": "Bravo",
+    "cue": "Whisky",
+    "icon": "bubble"
+   },
+   {
+    "head": "Ruby",
+    "cue": "Ruby",
+    "icon": "terminal"
+   }
+  ]
+ },
+ "s39": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "terminal",
+  "title": "示範　字示範文",
+  "window": "安裝",
+  "lines": [
+   {
+    "text": "示範文字：範文字示範",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文：示範文字示 CLI",
+    "cue": "示範文"
+   },
+   {
+    "text": "curl …",
+    "command": true,
+    "cue": "curl"
+   }
+  ]
+ },
+ "s40": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "terminal",
+  "title": "示範文字示範文字示",
+  "window": "裝之前先檢測",
+  "lines": [
+   {
+    "text": "示範文字示範文字",
+    "cue": "示範"
+   },
+   {
+    "text": "示範：字示範文字示",
+    "tone": "green",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字，範文字",
+    "cue": "示範文"
+   }
+  ]
+ },
+ "s41": {
+  "tag": "警告",
+  "title": "示範",
+  "tiles": [
+   {
+    "head": "列出的家族",
+    "sub": "示範文字示範文",
+    "cue": "示範",
+    "tone": "red",
+    "icon": "cube"
+   },
+   {
+    "head": "Laurel 格式",
+    "sub": "示範文字示範文",
+    "cue": "Laurel",
+    "tone": "red",
+    "icon": "file"
+   }
+  ],
+  "template": "tiles"
+ },
+ "s42": {
+  "tag": "警告",
+  "title": "示範",
+  "big": "示範文",
+  "tone": "red",
+  "lines": [
+   "示範文字示範文字"
+  ],
+  "icon": "warn"
+ },
+ "s43": {
+  "tag": "警告",
+  "title": "示範",
+  "big": "示範文字示範",
+  "tone": "red",
+  "lines": [
+   "示範文字示範文字"
+  ],
+  "icon": "warn"
+ },
+ "s44": {
+  "tag": "身分",
+  "owner": "thesysdev /",
+  "name": "Xray",
+  "chips": [
+   "TypeScript",
+   "MIT 示範"
+  ],
+  "icon": "laptop",
+  "cue": "Xray"
+ },
+ "s45": {
+  "tag": "大數字",
+  "title": "Xray 字示範",
+  "label": "示範文字",
+  "big": "+5,893",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範文字 22,400 示",
+    "cue": "示範"
+   }
+  ],
+  "icon": "star",
+  "cue": "5,893"
+ },
+ "s46": {
+  "tag": "對照",
+  "title": "示範：字示範文字示範文字示",
+  "left": {
+   "head": "介面",
+   "tone": "green",
+   "lines": [
+    "示範文字示範"
+   ],
+   "cue": "示範",
+   "icon": "laptop"
+  },
+  "right": {
+   "head": "文字",
+   "tone": "blue",
+   "lines": [
+    "示範文字示"
+   ],
+   "cue": "示範",
+   "icon": "file"
+  }
+ },
+ "s47": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "build",
+  "title": "示範文　示範文字示範文",
+  "window": "介面邊輸出邊長出來",
+  "lines": [
+   {
+    "text": "示範文",
+    "cue": "Xray"
+   },
+   {
+    "text": "示範",
+    "cue": "示範"
+   },
+   {
+    "text": "示範",
+    "cue": "示範文"
+   },
+   {
+    "text": "示範文",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s48": {
+  "tag": "流程",
+  "title": "示範文　示範文字示範文字",
+  "steps": [
+   {
+    "head": "元件庫",
+    "sub": "示範文字",
+    "cue": "示範文",
+    "icon": "cube"
+   },
+   {
+    "head": "提示詞",
+    "sub": "示範文字",
+    "cue": "示範文",
+    "icon": "file"
+   },
+   {
+    "head": "模型輸出",
+    "sub": "示範文字示範",
+    "cue": "示範",
+    "icon": "check"
+   }
+  ]
+ },
+ "s49": {
+  "tag": "並列要點",
+  "title": "示範文　示範文字示",
+  "tiles": [
+   {
+    "head": "Aspen",
+    "cue": "Aspen",
+    "icon": "cube"
+   },
+   {
+    "head": "Sorrel",
+    "cue": "Sorrel",
+    "icon": "cube"
+   },
+   {
+    "head": "Ivory",
+    "cue": "Ivory",
+    "icon": "cube"
+   }
+  ],
+  "chips": [
+   {
+    "text": "Sierra",
+    "cue": "Sierra"
+   },
+   {
+    "text": "Tango",
+    "cue": "Tango"
+   }
+  ]
+ },
+ "s50": {
+  "tag": "流程",
+  "template": "screen",
+  "kind": "terminal",
+  "title": "示範　字示範文",
+  "window": "終端機",
+  "lines": [
+   {
+    "text": "npx …（文字示範）",
+    "command": true,
+    "cue": "npx"
+   },
+   {
+    "text": "示範文字示範文字示",
+    "tone": "green",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s51": {
+  "tag": "重點",
+  "template": "screen",
+  "kind": "browser",
+  "title": "示範文字示範",
+  "window": "Playground",
+  "lines": [
+   {
+    "text": "示範文字示範文字",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字示",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文字示範",
+    "cue": "示範"
+   }
+  ]
+ },
+ "s52": {
+  "tag": "大數字",
+  "title": "示範　字示範文字示範",
+  "label": "示範文字示範文 token",
+  "big": "67%",
+  "count": false,
+  "lines": [
+   {
+    "text": "示範文字：JSON",
+    "cue": "JSON"
+   },
+   {
+    "text": "示範文字示範文",
+    "cue": "示範文"
+   }
+  ],
+  "icon": "magnifier",
+  "cue": "67%"
+ },
+ "s53": {
+  "tag": "對照",
+  "template": "screen",
+  "kind": "bars",
+  "title": "README 字示範文",
+  "window": "README 表格原值",
+  "lines": [
+   {
+    "text": "示範文字示範文字",
+    "fill": 0.528,
+    "value": "52.8%",
+    "tone": "green",
+    "icon": "clipboard",
+    "cue": "示範"
+   },
+   {
+    "text": "示範文：示範文",
+    "fill": 0.454,
+    "value": "45.4%",
+    "tone": "gold",
+    "icon": "laptop",
+    "cue": "示範文"
+   }
+  ]
+ },
+ "s54": {
+  "tag": "對照",
+  "title": "示範文字示範文",
+  "left": {
+   "head": "兩個",
+   "tone": "green",
+   "cue": "示範",
+   "lines": [
+    "示範文字示",
+    "示範文字示",
+    "Yankee・Lima"
+   ],
+   "icon": "laptop"
+  },
+  "right": {
+   "head": "三個",
+   "tone": "gold",
+   "cue": "示範",
+   "lines": [
+    {
+     "text": "示範",
+     "cue": "示範"
+    },
+    {
+     "text": "示範文",
+     "cue": "示範文"
+    },
+    {
+     "text": "示範文字示範",
+     "cue": "示範文"
+    }
+   ],
+   "icon": "check"
+  }
+ },
+ "s55": {
+  "tag": "警告",
+  "title": "示範",
+  "big": "示範＝字示範",
+  "tone": "red",
+  "lines": [
+   {
+    "text": "示範文字示範文",
+    "cue": "示範文"
+   }
+  ],
+  "icon": "star",
+  "cue": "示範"
+ },
+ "s56": {
+  "tag": "重點",
+  "title": "示範文字示",
+  "big": "示範文",
+  "tone": "gold",
+  "lines": [
+   {
+    "text": "示範文字示範文字示",
+    "cue": "示範"
+   }
+  ],
+  "icon": "magnifier",
+  "cue": "示範文"
+ },
+ "s57": {
+  "tag": "重點",
+  "title": "示範文字示範文字",
+  "big": "示範",
+  "tone": "gold",
+  "lines": [
+   "示範文"
+  ],
+  "icon": "bubble",
+  "cue": "示範"
+ },
+ "s58": {
+  "tag": "並列要點",
+  "title": "示範文字",
+  "tiles": [
+   {
+    "head": "按讚",
+    "cue": "示範",
+    "icon": "star"
+   },
+   {
+    "head": "訂閱",
+    "cue": "示範",
+    "icon": "bell"
+   },
+   {
+    "head": "下週見",
+    "cue": "示範",
+    "icon": "check"
+   }
+  ]
+ }
+}

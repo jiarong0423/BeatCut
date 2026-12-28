@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "note": "聽寫模型都在這裡設定。中文用 Breeze-ASR-25 比 Whisper small 準（對字幕相似度 0.762 比 0.672），但要自己下載；沒裝就用 small。",
+  "models": {
+    "breeze25_int8": {"path": "~/models/breeze-asr-25-int8-ct2", "compute_type": "int8", "license": "Apache-2.0", "source": "phate334/Breeze-ASR-25-int8-CT2", "bytes": 1558764253},
+    "small": {"path": "small", "compute_type": "int8", "license": "MIT", "source": "Systran/faster-whisper-small"},
+    "small_en": {"path": "small.en", "compute_type": "int8", "license": "MIT", "source": "Systran/faster-whisper-small.en"},
+    "base": {"path": "base", "compute_type": "int8", "license": "MIT", "source": "Systran/faster-whisper-base"}
+  },
+  "roles": {
+    "source": {"model": "breeze25_int8", "beam": 5, "long_beam": 1, "detect_beam": 1, "why": "原片逐字稿（取材 pre）；超過 10 分鐘的長片用 long_beam：實測快三成，字 98.8% 一樣"},
+    "film": {"model": "breeze25_int8", "beam": 5, "why": "成片聽寫（聲音關，對字幕）：和原片用同一個模型，比較才公平"},
+    "batch": {"model": "small", "beam": 5, "why": "大量轉錄：Breeze 慢約 5 倍，量大時用 small"},
+    "sub_en": {"model": "small_en", "beam": 5, "why": "剪輯台自動字幕：英文影片"},
+    "sub_auto": {"model": "small", "beam": 5, "why": "剪輯台自動字幕：自動偵測語言"},
+    "sub_fast": {"model": "base", "beam": 3, "why": "剪輯台自動字幕：快速草稿"}
+  },
+  "menu": [
+    {"role": "source", "label": "中文（Breeze，最準）", "language": "zh"},
+    {"role": "sub_en", "label": "英文（Whisper small.en）", "language": "en"},
+    {"role": "sub_auto", "label": "自動偵測語言（Whisper small）", "language": null},
+    {"role": "sub_fast", "label": "快速草稿（Whisper base）", "language": null}
+  ]
+}

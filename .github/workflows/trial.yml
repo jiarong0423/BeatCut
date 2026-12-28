@@ -1,0 +1,27 @@
+# 發新版前手動跑：從下載開始裝一次、出片、加裝自動上字幕並比對，再跑全部測試。沒公開時 Mac 的時數算十倍。
+name: trial
+on:
+  workflow_dispatch:
+    inputs:
+      systems:
+        description: 'JSON，例如 ["windows-latest"]、["macos-15-intel"]'
+        default: '["ubuntu-latest", "windows-latest"]'
+permissions:
+  contents: read
+jobs:
+  captions:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: ${{ fromJSON(inputs.systems) }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -X utf8 tools/try_install.py try captions
+      # Mac 平常不會自動測，借到的時候順便跑全部測試（用剛裝好的那一套）
+      - if: ${{ !cancelled() && runner.os == 'macOS' }}
+        run: PATH="$PWD/try/runtime/bin:$PATH" BEATCUT_HOME="$PWD/films" try/runtime/venv/bin/python -B tools/run_tests.py
